@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.1 (2026-12-08)
 
 - Dropped `missingVariables`: the API now places a crew call even when some
   of its variables are missing (each is left blank in the greeting and read
